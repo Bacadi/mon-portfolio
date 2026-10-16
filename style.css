@@ -309,12 +309,11 @@ h2 {
   margin-bottom: 12px;
 }
 
-/* Image : une hauteur explicite est nécessaire (height: 90% ne marchait pas
-   car le parent n'avait pas de hauteur définie) */
+
 .img-div {
   width: 100%;
   aspect-ratio: 16 / 9;
-  background-image: url('images/balance.jpg');
+  background-image: url('images/tpdrum.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
