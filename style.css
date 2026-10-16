@@ -250,7 +250,7 @@ h2 {
 }
 
 .card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-10px);
   border-color: var(--accent);
   box-shadow: 0 0 20px var(--accent)
 }
@@ -278,10 +278,115 @@ h2 {
   transform: translateY(0);
 }
 
-.card:hover {
-  transform: translateY(-10px);
-  border-color: var(--accent);
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  align-items: start;      /* seule la carte survolée grandit, pas ses voisines */
+  /* overflow: hidden supprimé : il coupait l'ombre et le translateY */
 }
+
+.project-card {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 0 20px var(--varcol2);
+}
+
+.project-card h3 {
+  font-family: var(--display);
+  font-size: 20px;
+  text-align: center;
+  color: var(--varcol1);
+  margin-bottom: 12px;
+}
+
+/* Image : une hauteur explicite est nécessaire (height: 90% ne marchait pas
+   car le parent n'avait pas de hauteur définie) */
+.img-div {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-image: url('images/balance.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: calc(var(--radius) - 4px);
+}
+
+/* ---- Partie qui se déploie ---- */
+.project-extra {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.5s ease, opacity 0.4s ease;
+}
+
+.project-extra-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.project-card:hover .project-extra,
+.project-card:focus-within .project-extra {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+/* ---- Contenu de la partie dépliée ---- */
+.project-desc {
+  display: block;
+  padding-top: 14px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.tag {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: 100px;
+}
+
+.project-card a {
+  display: block;
+  width: 60%;
+  margin: 14px auto 0;
+  padding: 5px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  transition: transform 0.3s ease, border-color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.project-card a:hover {
+  text-shadow: 0 0 20px var(--ink);
+  border-color: var(--line);
+  transform: scale(1.05);   /* remplace font-size, qui faisait sauter la mise en page */
+}
+
+
+
 
 .contact-div {
   display: flex;
@@ -305,7 +410,7 @@ h2 {
 
 .cont a {
   text-decoration: none;
-  color: var(--bg-alt);
+  color: #FAF7F2;
   margin-left: 20px;
   padding: 5px;
   border: 2px solid transparent;
@@ -314,11 +419,12 @@ h2 {
 }
 
 .cont a:hover {
-  color: var(--accent);
-  border: 2px solid var(--accent);
-  text-shadow: 0 0 4px var(--accent);
+  color: #FAF7F2;
+  border: 2px solid #FAF7F2;
+  text-shadow: 0 0 4px #FAF7F2;
   font-size: 1.1rem;
 }
+
 
 footer {
   display: flex;
@@ -363,5 +469,12 @@ footer {
 
   .cards-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) and (max-width: 768px) {
+  .project-extra {
+    grid-template-rows: 1fr;
+    opacity: 1;
   }
 }
