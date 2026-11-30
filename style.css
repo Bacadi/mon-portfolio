@@ -236,6 +236,10 @@ h2 {
   margin-top: 20px;
 }
 
+.para p {
+  margin-left: 20px;
+}
+
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
