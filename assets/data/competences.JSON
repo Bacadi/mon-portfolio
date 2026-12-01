@@ -24,7 +24,7 @@
         "nom": "PHP",
         "niveau": 65,
         "description": "PHP ou Hypertext Preprocessor est un language de script exécuté côté serveur, qui permet l'échange de requêtes entre les serveurs et les pages web",
-        "autoeval": "Mon expérience en PHP se résume à l'échange page web serveur en requêtes SQL et l'affichage des données serveur, ainsi que la programmation orientée objet. Néanmoins, je n'ai pas encore expérimenter l'entretient d'un site sur le long terme",
+        "autoeval": "Mon expérience en PHP porte sur le traitement des échanges entre les pages web et le serveur, l'interaction avec une base de données à l'aide de requêtes SQL et l'affichage des données récupérées, ainsi que sur la programmation orientée objet. Néanmoins, je n'ai pas encore expérimenté la maintenance d'un site sur le long terme.",
         "technique": true
     },
     
