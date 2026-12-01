@@ -14,6 +14,13 @@
         "technique": true
     },
     {
+        "nom": "CSS",
+        "niveau": 50,
+        "description": "CSS ou Cascading Style Sheets est le language de programmation définissant l'apparence visuelle et la mise en page des pages web.",
+        "autoeval": "Je suis confiant en mon expérience en matière de style de page web et d'animations, mais je sais qu'il me reste beaucoup de techniques à découvrir et expérimenter",
+        "technique": true
+    },
+    {
         "nom": "Travail en équipe",
         "niveau": 80,
         "description": "Communication et coopération d'un groupe d'individu sur un objectif commun.",
