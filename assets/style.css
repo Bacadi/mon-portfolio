@@ -24,7 +24,7 @@ html[data-theme="dark"] {
   --bg: #1F1B16;
   --bg-alt: #7A7266;
   --ink: #FAF7F2;
-  --ink-soft: #EFE7DA ;
+  --ink-soft: #EFE7DA;
   --accent: #EFE4D3;
   --accent-soft: #6e5838;
   --varcol1: #C9A876;
@@ -38,6 +38,7 @@ body {
   font-family: var(--body);
   line-height: 1.5;
 }
+
 .wrap {
   max-width: 1080px;
   margin: 0 auto;
@@ -84,10 +85,17 @@ nav .wrap {
 }
 
 
-#sun { display: none; }
+#sun {
+  display: none;
+}
 
-html[data-theme="dark"] #moon { display: none; }
-html[data-theme="dark"] #sun { display: inline; }
+html[data-theme="dark"] #moon {
+  display: none;
+}
+
+html[data-theme="dark"] #sun {
+  display: inline;
+}
 
 
 
@@ -147,7 +155,8 @@ h1 {
   max-width: 780px;
 }
 
-h1 .accent {
+h1 .accent,
+h2 .accent {
   color: #6e5838;
 }
 
@@ -230,14 +239,14 @@ h2 {
 }
 
 .para {
-  margin:  30px;
+  margin: 30px;
   color: var(--ink-soft);
 
 }
 
 .para h3 {
-  color:var(--accent);
-  font-family: var(var(--display));
+  color: var(--accent);
+  font-family: var(--display);
   font-size: clamp(1rem, 2.1vw, 1.6rem);
   margin-top: 20px;
 }
@@ -292,7 +301,8 @@ h2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 50px;
-  align-items: start;      /* seule la carte survolée grandit, pas ses voisines */
+  align-items: start;
+  /* seule la carte survolée grandit, pas ses voisines */
   /* overflow: hidden supprimé : il coupait l'ombre et le translateY */
 }
 
@@ -391,7 +401,8 @@ h2 {
 .project-card a:hover {
   text-shadow: 0 0 20px var(--ink);
   border-color: var(--line);
-  transform: scale(1.05);   /* remplace font-size, qui faisait sauter la mise en page */
+  transform: scale(1.05);
+  /* remplace font-size, qui faisait sauter la mise en page */
 }
 
 
@@ -404,7 +415,7 @@ h2 {
   background-color: #1F1B16;
   padding: 40px;
   border: 2px solid var(--ink);
-  border-radius: var(--radius); 
+  border-radius: var(--radius);
 }
 
 
@@ -455,8 +466,49 @@ footer {
     stroke 0.4s ease,
     box-shadow 0.4s ease !important;
 }
+
+/* SKILLLL */
+
+/*parties skill*/
+.autoEval {
+  font-style: italic;
+}
+
+.autoEval::after, .autoEval::before {
+  content: '"';
+}
+/*progessbar*/
+.barreSkills {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25%;
+  height: 12px;
+  margin-left: 20px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: var(--accent-soft);
+  --barrebg: var(--accent);
+}
+
+/* Chrome, Edge, Safari : le fond */
+.barreSkills::-webkit-progress-bar {
+  background-color: var(--accent-soft);
+}
+
+/* Chrome, Edge, Safari : la partie remplie */
+.barreSkills::-webkit-progress-value {
+  background-color: var(--barrebg);
+}
+
+/* Firefox : la partie remplie */
+.barreSkills::-moz-progress-bar {
+  background-color: var(--barrebg);
+}
+
 /* Respecte les utilisateurs qui réduisent les animations */
 @media (prefers-reduced-motion: reduce) {
+
   .theme-transition,
   .theme-transition *,
   .theme-transition *::before,
@@ -467,10 +519,10 @@ footer {
 
 @media (max-width: 680px) {
 
-    .navlinks {
+  .navlinks {
     display: none;
   }
-  
+
   .sh-grid {
     grid-template-columns: 1fr;
   }
