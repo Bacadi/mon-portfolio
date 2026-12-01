@@ -27,7 +27,13 @@
         "autoeval": "Mon expérience en PHP porte sur le traitement des échanges entre les pages web et le serveur, l'interaction avec une base de données à l'aide de requêtes SQL et l'affichage des données récupérées, ainsi que sur la programmation orientée objet. Néanmoins, je n'ai pas encore expérimenté la maintenance d'un site sur le long terme.",
         "technique": true
     },
-    
+    {
+        "nom": "SQL",
+        "niveau": 80,
+        "description": "SQL ou Structured Query Language est le language informatique utilisé pour intéragir avec des bases de données",
+        "autoeval": "En SQL, je sais consulter et modifier des données, réaliser des jointures et utiliser des tables pivots.",
+        "technique": true
+    },
 
 
     {
