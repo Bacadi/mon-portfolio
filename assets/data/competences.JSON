@@ -1,20 +1,23 @@
 [
     {
+        "nom": "H.T.M.L",
+        "niveau": 90,
+        "description": "HTML ou Hyper Text Markup Language est le language de programmation permettant la création de pages web.",
+        "autoeval": "J'estime que mon niveau dans ce language est très solide, je suis capable de produire des sites bien hiérarchisés et bien construits",
+        "technique": true
+    },
+    {
         "nom": "JavaScript",
         "niveau": 75,
         "description": "Language de programmation rendant les pages web interactives et dynamiques.",
-        "autoeval": "Je suis à l'aise avec le DOM et avancé dans les bases bien que je manque d'expérience.",
+        "autoeval": "Je suis à l'aise avec le DOM, avec les fonctions et l'asynchrone bien que je manque d'expérience en la matière.",
         "technique": true
     },
-    
-
-
-    
     {
         "nom": "Travail en équipe",
         "niveau": 80,
         "description": "Communication et coopération d'un groupe d'individu sur un objectif commun.",
-        "autoeval": "Je suis très à l'aise en travail de groupe ou d'équipe, je peux donner des instrucion claires et les comprendre.",
+        "autoeval": "Je suis très à l'aise en travail de groupe ou d'équipe, je peux donner des instrucion claires et comprendre efficacement des demmandes.",
         "technique": false
     }
 ]
