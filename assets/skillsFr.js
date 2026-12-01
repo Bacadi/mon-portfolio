@@ -16,7 +16,7 @@ function ajouter(parent, balise, texte = '') {
 async function afficherCompetences() {
     const techniques = document.querySelector('#hSkillDips');
     const comportementales = document.querySelector('#sSkillDips');
-    const competences = await chargerJSON('data/competences.JSON');
+    const competences = await chargerJSON('../assets/data/competences.json');
 
     competences.forEach((competence) => {
         // On choisit la zone selon le booléen
