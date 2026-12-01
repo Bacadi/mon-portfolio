@@ -15,7 +15,7 @@
     },
     {
         "nom": "CSS",
-        "niveau": 50,
+        "niveau": 70,
         "description": "CSS ou Cascading Style Sheets est le langage de programmation définissant l'apparence visuelle et la mise en page des pages web.",
         "autoeval": "Je suis à l'aise avec la mise en forme et les animations de pages web, même s'il me reste de nombreuses techniques à découvrir et à expérimenter.",
         "technique": true
@@ -29,7 +29,7 @@
     },
     {
         "nom": "SQL",
-        "niveau": 80,
+        "niveau": 85,
         "description": "SQL ou Structured Query Language est le langage informatique utilisé pour intéragir avec des bases de données",
         "autoeval": "En SQL, je sais consulter et modifier des données, réaliser des jointures et utiliser des tables pivots.",
         "technique": true
