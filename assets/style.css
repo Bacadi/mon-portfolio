@@ -108,6 +108,12 @@ html[data-theme="dark"] #sun { display: inline; }
   transition: all 0.3s;
 }
 
+.navlinks a img {
+  height: 15px;
+  width: 30px;
+  margin-top: 4px;
+}
+
 .navlinks a:hover {
   color: var(--ink);
   transform: scale(1.05);
@@ -214,7 +220,7 @@ h2 {
 
 .shcard a {
   display: inline;
-  text-decoration: none;
+  text-decoration: underline;
   color: var(--ink);
   transition: all 0.3s;
 }
