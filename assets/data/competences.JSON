@@ -1,0 +1,20 @@
+[
+    {
+        "nom": "JavaScript",
+        "niveau": 75,
+        "description": "Language de programmation rendant les pages web interactives et dynamiques.",
+        "autoeval": "Je suis à l'aise avec le DOM et avancé dans les bases bien que je manque d'expérience.",
+        "technique": true
+    },
+    
+
+
+    
+    {
+        "nom": "Travail en équipe",
+        "niveau": 80,
+        "description": "Communication et coopération d'un groupe d'individu sur un objectif commun.",
+        "autoeval": "Je suis très à l'aise en travail de groupe ou d'équipe, je peux donner des instrucion claires et les comprendre.",
+        "technique": false
+    }
+]
