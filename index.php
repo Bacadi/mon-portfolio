@@ -1,4 +1,4 @@
 <?php
 
-header("Location : /fr");
+header("Location: /fr");
 exit;
