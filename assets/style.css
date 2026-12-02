@@ -411,7 +411,6 @@ h2 {
   text-shadow: 0 0 20px var(--ink);
   border-color: var(--line);
   transform: scale(1.05);
-  /* remplace font-size, qui faisait sauter la mise en page */
 }
 
 
