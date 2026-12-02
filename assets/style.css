@@ -384,6 +384,14 @@ h2 {
   border: 1px solid var(--line);
   padding: 5px 12px;
   border-radius: 100px;
+  transition: all 0.3s ease;
+}
+
+.tag:hover {
+  cursor: pointer;
+  color: var(--ink);
+  background: var(--varcol2);
+  border: 1px solid var(--accent);
 }
 
 .project-card a {
@@ -474,6 +482,32 @@ footer {
 
 /*parties skill*/
 
+.cptCard {
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  padding: 0 0 0;
+}
+
+.cptCard:hover {
+  border: 5px solid var(--varcol2);
+  border-radius: var(--radius);
+  padding: 0 1em 1em;
+  box-shadow: 0 0 20px var(--varcol2);
+}
+
+.cptCard p:first-of-type {
+  max-height: 0;
+  opacity: 0;
+  margin: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease, margin 0.3s ease;
+}
+
+.cptCard:hover p:first-of-type {
+  max-height: 5em;   
+  opacity: 1;
+  margin: revert;     
+}
 
 .autoEval {
   font-style: italic;

@@ -48,6 +48,16 @@ document.querySelectorAll(".darkBtn").forEach((icon) => {
   });
 });
 
+// petit p class tag
+
+const cptTags = document.querySelectorAll('.tag');
+
+cptTags.forEach((tag) => {
+  tag.addEventListener('click', () => {
+    window.location.href = "/fr/skills.html";
+  });
+});
+
 // cliques sur grosses div redirect
 
 const bigDivSkill = document.getElementById('bigDivSkill');

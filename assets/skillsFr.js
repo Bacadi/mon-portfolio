@@ -23,6 +23,7 @@ async function afficherCompetences() {
         const conteneur = competence.technique ? techniques : comportementales;
 
         const carte = ajouter(conteneur, 'article');
+        carte.classList.add('cptCard');
         ajouter(carte, 'h3', competence.nom);
         ajouter(carte, 'p', competence.description);
 
