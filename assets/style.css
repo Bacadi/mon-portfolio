@@ -332,14 +332,16 @@ h2 {
 
 
 .img-div {
+  display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background-image: url('images/tpdrum.png');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   border-radius: calc(var(--radius) - 4px);
 }
+
+
 
 /* ---- Partie qui se déploie ---- */
 .project-extra {
@@ -359,6 +361,8 @@ h2 {
   grid-template-rows: 1fr;
   opacity: 1;
 }
+
+
 
 /* ---- Contenu de la partie dépliée ---- */
 .project-desc {
@@ -411,6 +415,18 @@ h2 {
   text-shadow: 0 0 20px var(--ink);
   border-color: var(--line);
   transform: scale(1.05);
+}
+
+.project-card a.img-div {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.project-card a.img-div:hover {
+  transform: none;
+  text-shadow: none;
 }
 
 

@@ -1,0 +1,16 @@
+[
+  {
+    "nom": "Projet Drumpad",
+    "image": "assets/images/tpdrum.png",
+    "description": [
+      "Utilisation de Javascript pour coder un drumpad fonctionnel au clic ou à l'appui des touches indiquées.",
+      "Fonctionnalités : Save, Loop, Play"
+    ],
+    "tags": ["HTML", "CSS", "JS"],
+    "demo": "https://bacadi.github.io/TP-drumpad/",
+    "lien": {
+      "texte": "→ Accéder au repo (GitHub)",
+      "url": "https://github.com/Bacadi/TP-drumpad"
+    }
+  }
+]
