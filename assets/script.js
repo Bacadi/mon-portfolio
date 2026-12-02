@@ -50,12 +50,10 @@ document.querySelectorAll(".darkBtn").forEach((icon) => {
 
 // petit p class tag
 
-const cptTags = document.querySelectorAll('.tag');
-
-cptTags.forEach((tag) => {
-  tag.addEventListener('click', () => {
-    window.location.href = "/fr/skills.html";
-  });
+document.addEventListener('click', (e) => {
+  if (e.target.closest('.tag')) {
+    window.location.href = 'fr/skills.html';
+  }
 });
 
 // cliques sur grosses div redirect
@@ -63,13 +61,13 @@ cptTags.forEach((tag) => {
 const bigDivSkill = document.getElementById('bigDivSkill');
 
 bigDivSkill.addEventListener('click', ()=>{
-  window.location.href = "/fr/skills.html"
+  window.location.href = "fr/skills.html"
 })
 
 const bigDivVisitor = document.getElementById('bigDivVisitor');
 
 bigDivVisitor.addEventListener('click', ()=>{
-  window.location.href = "/fr/experiences.html"
+  window.location.href = "fr/experiences.html"
 })
 
 // //effet halo
