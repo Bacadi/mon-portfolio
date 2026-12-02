@@ -209,6 +209,7 @@ h2 {
   transform: translateY(-10px);
   border-color: var(--varcol2);
   box-shadow: 0 0 20px var(--varcol2);
+  cursor: pointer;
 }
 
 .shcard h3 {
@@ -469,7 +470,11 @@ footer {
 
 /* SKILLLL */
 
+
+
 /*parties skill*/
+
+
 .autoEval {
   font-style: italic;
 }
@@ -505,6 +510,9 @@ footer {
 .barreSkills::-moz-progress-bar {
   background-color: var(--barrebg);
 }
+
+
+
 
 /* Respecte les utilisateurs qui réduisent les animations */
 @media (prefers-reduced-motion: reduce) {
