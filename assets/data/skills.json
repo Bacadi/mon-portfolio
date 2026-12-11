@@ -1,0 +1,40 @@
+[
+    {
+        "nom": "H.T.M.L",
+        "description": "HTML, or HyperText Markup Language, is the markup language used to create web pages.",
+        "autoeval": "I have a strong level in HTML and am able to create well-structured and clearly organized pages.",
+        "technique": true
+    },
+    {
+        "nom": "JavaScript",
+        "description": "Programming language used to make web pages interactive and dynamic.",
+        "autoeval": "I am comfortable with the DOM and functions. I understand asynchronous programming, but I still need more experience in this area.",
+        "technique": true
+    },
+    {
+        "nom": "CSS",
+        "description": "CSS, or Cascading Style Sheets, is the stylesheet language used to define the visual appearance and layout of web pages.",
+        "autoeval": "I am comfortable with styling and animating web pages, although many techniques remain for me to discover and practice.",
+        "technique": true
+    },
+    {
+        "nom": "PHP",
+        "description": "PHP, or Hypertext Preprocessor, is a server-side scripting language used to exchange requests between servers and web pages.",
+        "autoeval": "My PHP experience includes handling exchanges between web pages and servers, interacting with databases using SQL queries, and displaying retrieved data, as well as object-oriented programming. However, I have not yet maintained a website over the long term.",
+        "technique": true
+    },
+    {
+        "nom": "SQL",
+        "description": "SQL, or Structured Query Language, is the computer language used to interact with databases.",
+        "autoeval": "In SQL, I can query and modify data, perform joins, and use pivot tables.",
+        "technique": true
+    },
+
+
+    {
+        "nom": "Teamwork",
+        "description": "Communication and cooperation between individuals working toward a common goal.",
+        "autoeval": "I am very comfortable working in a group or team. I can give clear instructions and effectively understand requests.",
+        "technique": false
+    }
+]

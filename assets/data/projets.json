@@ -1,7 +1,7 @@
 [
   {
     "nom": "Projet Drumpad",
-    "image": "assets/images/tpdrum.png",
+    "image": "../assets/images/tpdrum.png",
     "description": [
       "Utilisation de Javascript pour coder un drumpad fonctionnel au clic ou à l'appui des touches indiquées.",
       "Fonctionnalités : Save, Loop, Play"
@@ -15,7 +15,7 @@
   },
   {
     "nom": "Cramme",
-    "image": "assets/images/instacramme.png",
+    "image": "../assets/images/instacramme.png",
     "description": [
       "Application sociale inspirée d'un réseaux social d'échanges",
       "Fonctionnalités : Login Register Session Save DataBase"

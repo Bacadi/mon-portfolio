@@ -1,0 +1,30 @@
+[
+  {
+    "nom": "Project Drumpad",
+    "image": "../assets/images/tpdrum.png",
+    "description": [
+      "Using Javascript to make a working drumpad with the possibility to record and play beats",
+      "Features: Save, Loop, Play"
+    ],
+    "tags": ["HTML", "CSS", "JS"],
+    "demo": "https://bacadi.github.io/TP-drumpad/",
+    "lien": {
+      "texte": "→ See the repo (GitHub)",
+      "url": "https://github.com/Bacadi/TP-drumpad"
+    }
+  },
+  {
+    "nom": "Cramme",
+    "image": "../assets/images/instacramme.png",
+    "description": [
+      "Social Application inspired by a sharing social media",
+      "Features: Login Register Session Save DataBase"
+    ],
+    "tags": ["HTML", "PHP", "SQL", "CSS", "JS"],
+    "demo": "https://bpalvadeau-project-cramme.prepa2.garage404.com",
+    "lien": {
+      "texte": "→ See the repo (GitHub)",
+      "url": "https://github.com/Bacadi/InstaCramme"
+    }
+  }
+]

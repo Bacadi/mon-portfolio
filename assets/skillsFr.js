@@ -27,13 +27,6 @@ async function afficherCompetences() {
         ajouter(carte, 'h3', competence.nom);
         ajouter(carte, 'p', competence.description);
 
-        const barre = ajouter(carte, 'progress');
-        barre.max = 100;
-        barre.value = competence.niveau;
-        barre.classList.add('barreSkills');
-
-        
-
         if (competence.autoeval) {
             const aEval = ajouter(carte, 'p', competence.autoeval);
             aEval.classList.add('autoEval')
