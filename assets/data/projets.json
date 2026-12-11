@@ -14,10 +14,10 @@
     }
   },
   {
-    "nom": "InstaCramme",
+    "nom": "Cramme",
     "image": "assets/images/instacramme.png",
     "description": [
-      "Application sociale inspirée d'Instagram",
+      "Application sociale inspirée d'un réseaux social d'échanges",
       "Fonctionnalités : Login Register Session Save DataBase"
     ],
     "tags": ["HTML", "PHP", "SQL", "CSS", "JS"],
